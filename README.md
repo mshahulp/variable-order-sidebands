@@ -1,6 +1,6 @@
 # Periodically modulated variable-order memory: sideband signatures in a Duffing oscillator
 
-Code accompanying the manuscript *"Periodically modulated variable-order memory: sideband signatures in a Duffing oscillator"* (submitted to *Axioms*, MDPI; special issue: `[to be added]`).
+Code accompanying the manuscript *"Periodically modulated variable-order memory: sideband signatures in a Duffing oscillator"* 
 Model: double-well Duffing oscillator with a Type III left Caputo derivative of order α(t) = α₀ + ε sin Ωt, ẍ + δ D^{α(t)}x − x + x³ = F cos ωt.
 
 The modulation of the fractional order produces sidebands at ω ± Ω around the driving frequency. The code computes them in four ways and compares the results:
