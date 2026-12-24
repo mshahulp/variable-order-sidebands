@@ -20,7 +20,7 @@ The modulation of the fractional order produces sidebands at ω ± Ω around the
 | `analysis/` | additional analyses (inversion on campaign data, fit-leakage check, noise and parameter-uncertainty tests, independent solver) |
 | `figures/` | one script per figure, written as SVG |
 | `tests/` | checksum verification |
-| `data/` | place for the results files (not stored in git; see `data/README.md`) |
+
 
 ## Setup
 
